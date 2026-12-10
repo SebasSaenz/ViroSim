@@ -2,17 +2,19 @@
 
 ViroSim simulates paired-end viral metagenomic sequencing reads from a list of NCBI Nucleotide accessions. It downloads the reference FASTA, runs InSilicoSeq, and counts the reads from each reference in the generated FASTQ files.
 
-## Install
+## Install with Conda
 
-Open a terminal in the ViroSim folder. Use Python 3.9 or later.
+With Conda installed, open a terminal in the ViroSim folder and run:
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
+CONDA_CHANNEL_PRIORITY=strict conda env create -f environment.yml
+conda activate virosim
+iss --version
 ```
 
-If InSilicoSeq is already installed in another environment, use `--iss /path/to/iss`.
+This creates a dedicated environment with Python 3.11 and InSilicoSeq 2.0.1. The channel priority setting applies only to the create command. When you return to ViroSim, run `conda activate virosim` again. Use `conda deactivate` when you finish.
+
+If you already have an environment named `virosim`, create a separate one with `CONDA_CHANNEL_PRIORITY=strict conda env create -n virosim-project -f environment.yml` and activate `virosim-project`.
 
 ## Run the included example
 
