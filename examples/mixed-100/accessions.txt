@@ -1,0 +1,109 @@
+# Bacteria
+NZ_CP027850.1  # Caulobacter segnis strain TK0059 chromosome
+NZ_CP083455.1  # Deinococcus taeanensis strain TS293 chromosome
+NZ_CP104213.1  # Deinococcus rubellus strain Ant6 chromosome
+NZ_CP129415.1  # Deinococcus altitudinis strain LMG 24022 chromosome
+NZ_CP129906.1  # Deinococcus radiomollis strain PO-04-20-132 chromosome
+NZ_CP158299.1  # Deinococcus sonorensis KR-87 chromosome
+NZ_CP196478.1  # Deinococcus saharensis strain HAN23 chromosome
+NC_012803.1  # Micrococcus luteus NCTC 2665
+NZ_CP083691.1  # Micrococcus porci strain KD337-16 chromosome
+NZ_CP085253.1  # Micrococcus antarcticus strain ABH-515 chromosome
+NZ_CP126965.1  # Micrococcus lylae strain UMB0955 chromosome
+NC_002662.1  # Lactococcus lactis subsp. lactis Il1403
+NC_008527.1  # Lactococcus cremoris subsp. cremoris SK11
+NC_011593.1  # Bifidobacterium longum subsp. infantis ATCC 15697 = JCM 1222 = DSM 20088
+NC_021593.2  # Bifidobacterium animalis subsp. lactis Bl12
+NZ_CP006018.1  # Bifidobacterium [indicum] DSM 20214 = LMG 11587 chromosome
+NZ_CP006711.2  # Bifidobacterium breve 12L chromosome
+NZ_CP010412.1  # Bifidobacterium bifidum strain BF3 chromosome
+NZ_CP010437.1  # Bifidobacterium adolescentis strain BB23 chromosome
+NZ_CP062938.1  # Bifidobacterium eulemuris strain DSM 100216 chromosome
+NZ_CP062939.1  # Bifidobacterium subtile strain KCTC 3272 chromosome
+NZ_CP071805.1  # Bifidobacterium pseudolongum strain NjM1 chromosome
+NZ_CP079233.1  # Bifidobacterium pseudocatenulatum strain YIT11953 chromosome
+NZ_CP128186.1  # Bifidobacterium catenulatum strain IMAUFB087 chromosome
+NZ_CP129674.1  # Bifidobacterium aquikefiricola strain WK041_4_12 chromosome
+
+# Bacteriophages
+NC_001422.1  # Escherichia phage phiX174
+NC_001332.1  # Enterobacteria phage I2-2
+NC_001416.1  # Enterobacteria phage lambda
+NC_001604.1  # Enterobacteria phage T7
+NC_003390.2  # Synechococcus phage P60
+NC_008152.1  # Escherichia phage K1-5
+NC_008515.1  # Escherichia phage RB32
+NC_012638.1  # Escherichia phage RB14
+NC_047769.1  # Escherichia phage AAPEc6
+NC_047778.1  # Pectobacterium phage PP2
+NC_047826.1  # Pseudomonas phage WRT
+NC_047827.1  # Pseudomonas phage KNP
+NC_047874.1  # Pseudomonas phage Pf1 ERZ-2017
+NC_047889.1  # Escherichia phage mutPK1A2
+NC_047899.1  # Escherichia phage VEc3
+NC_047942.1  # Escherichia phage Ebrios
+NC_047953.1  # Pseudomonas phage vB_PaeP_130_113
+NC_047954.1  # Pseudomonas phage Njord
+NC_047955.1  # Pseudomonas phage Nerthus
+NC_047956.1  # Pseudomonas phage Achelous
+NC_047957.1  # Pseudomonas phage Alpheus
+NC_047961.1  # Dickeya phage Dagda
+NC_047963.1  # Pectobacterium phage Jarilo
+NC_047964.1  # Dickeya phage Ninurta
+NC_047965.1  # Pseudomonas phage 22PfluR64PP
+NC_047984.1  # Escherichia phage vB_EcoP_S523
+NC_047997.1  # Pseudomonas phage PFP1
+NC_048002.1  # Escherichia phage SRT7
+NC_048023.1  # Escherichia phage Vec13
+NC_048052.1  # Dickeya phage vB_DsoP_JA10
+NC_048056.1  # Pectobacterium phage Gaspode
+NC_048057.1  # Dickeya phage Katbat
+NC_048058.1  # Pectobacterium phage Lelidair
+NC_048059.1  # Dickeya phage Luksen
+NC_048061.1  # Pectobacterium phage Nobby
+NC_048063.1  # Escherichia phage LL2
+NC_048064.1  # Escherichia phage LL11
+NC_048071.1  # Escherichia phage IMM-002
+NC_048078.1  # Escherichia phage N30
+NC_048079.1  # Escherichia phage C5
+NC_048103.1  # Pectobacterium phage PPWS2 DNA
+NC_048111.1  # Pectobacterium phage Arno160
+NC_048116.1  # Pectobacterium phage Clickz
+NC_048136.1  # Escherichia phage vB_EcoP-Ro45lw
+NC_048171.1  # Synechococcus phage S-B28
+NC_048172.1  # Escherichia phage Minorna
+NC_048177.1  # Escherichia phage Lidtsur
+NC_054908.1  # Escherichia phage vB_EcoM_DalCa
+NC_054910.1  # Escherichia phage EcNP1
+NC_054912.1  # Escherichia phage vB_EcoM_F1
+
+# Plant viruses
+NC_001367.1  # Tobacco mosaic virus
+NC_011620.1  # Potato virus X
+NC_002509.2  # Turnip mosaic virus
+NC_003630.1  # Pepper mild mottle virus
+NC_003795.1  # Shallot virus X
+NC_004322.1  # Tulip virus X
+NC_010832.1  # Lettuce virus X
+NC_003093.1  # Indian citrus ringspot virus
+NC_001801.1  # Cucumber green mottle mosaic virus
+NC_001555.1  # Tobacco etch virus
+
+# Crayfish viruses
+NC_036389.1  # Chequa iflavirus isolate A14-49.4
+PP539711.1  # Faxonius rusticus nudivirus isolate INF65hFr
+PP539710.1  # Faxonius virilis nudivirus isolate INF2hFV
+PP539709.1  # Faxonius propinquus nudivirus isolate FP6H
+
+# Other environmental viruses (aquatic and algal)
+NC_037057.1  # Dishui lake phycodnavirus 1
+NC_010191.2  # Ostreococcus tauri virus OtV5
+NC_028112.1  # Yellowstone lake phycodnavirus 1 DNA
+NC_028110.1  # Yellowstone lake phycodnavirus 2 DNA
+NC_028108.1  # Yellowstone lake phycodnavirus 3 DNA
+NC_028093.1  # Ostreococcus lucimarinus virus 7 isolate OlV7
+NC_014767.1  # Micromonas sp. RCC1109 virus MpV1
+NC_014765.1  # Bathycoccus sp. RCC1105 virus BpV1
+NC_008724.1  # Acanthocystis turfacea Chlorella virus 1
+NC_007346.1  # Emiliania huxleyi virus 86
+NC_000852.5  # Paramecium bursaria Chlorella virus 1

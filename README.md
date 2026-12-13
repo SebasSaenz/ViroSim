@@ -1,6 +1,6 @@
 # ViroSim
 
-ViroSim simulates paired-end viral metagenomic sequencing reads from a list of NCBI Nucleotide accessions. It downloads the reference FASTA, runs InSilicoSeq, and counts the reads from each reference in the generated FASTQ files.
+ViroSim is a command-line wrapper for InSilicoSeq. Give it a list of NCBI Nucleotide accessions or start with an included example. It retrieves the reference FASTA, runs InSilicoSeq to simulate paired-end sequencing reads, and reports the observed read proportion for each reference. It was designed for viral metagenomics and also works with other nucleotide references, including bacterial chromosomes.
 
 ## Install with Conda
 
@@ -31,9 +31,58 @@ python virosim.py \
 
 The example was verified with 250 and 750 reads in `runs/abundance/read_proportions.csv`. Use a new output directory for each run. You can set `NCBI_EMAIL` in your environment to omit `--email`.
 
+## Default datasets
+
+The default datasets use abundance fractions. Set the total number of individual reads with InSilicoSeq's `--n_reads` option. The names after `#` in the accession lists are comments, so you can pass the lists directly to ViroSim.
+
+| Dataset | Accessions | Abundance profile | Expected mix |
+| --- | --- | --- | --- |
+| `mixed-10` | [10 named accessions](examples/mixed-10/accessions.txt) | [abundance.csv](examples/mixed-10/abundance.csv) | Four bacteriophages, three plant viruses, and three crayfish or crayfish-associated viruses. Each accession has a 10% target. |
+| `mixed-100` | [100 named accessions](examples/mixed-100/accessions.txt) | [abundance.csv](examples/mixed-100/abundance.csv) | 50% bacterial reads and 50% viral reads, with phages accounting for 70% of the viral reads. |
+| `dna-rna-20` | [20 named accessions](examples/dna-rna-20/accessions.txt) | [abundance.csv](examples/dna-rna-20/abundance.csv) | Ten DNA viruses and ten RNA viruses. Each accession has a 5% target. |
+
+### Mixed-10
+
+This small dataset includes phages such as phiX174, plant viruses such as tobacco mosaic virus, and Chequa iflavirus. Its two signal crayfish-associated records are GenBank contigs described as near-complete genomes in the [signal crayfish virome study](https://doi.org/10.3390/v13112259).
+
+### Mixed-100
+
+| Group | Accessions | Share of all reads | Share per accession |
+| --- | ---: | ---: | ---: |
+| Bacteria | 25 | 50% | 2% |
+| Bacteriophages | 50 | 35% | 0.7% |
+| Plant viruses | 10 | 6% | 0.6% |
+| Crayfish viruses | 4 | 2.4% | 0.6% |
+| Other environmental viruses | 11 | 6.6% | 0.6% |
+| **Total** | **100** | **100%** | |
+
+The bacterial entries use one chromosome accession per species. The crayfish group includes Chequa iflavirus and three complete [North American crayfish nudivirus genomes](https://doi.org/10.1016/j.virol.2024.110183). The other environmental viruses are aquatic and algal viruses, including lake phycodnaviruses and viruses of marine microalgae. This is a fixed simulation mixture.
+
+### DNA and RNA viruses
+
+The `dna-rna-20` dataset uses 20 complete viral genome records. The DNA group includes four bacteriophages, one crayfish nudivirus, and five algal viruses. The RNA group includes nine plant viruses and Chequa iflavirus. The profile allocates 50% of reads to each group and 5% to each genome.
+
+DNA and RNA describe the source genomes. InSilicoSeq uses the nucleotide FASTA for both groups and simulates paired-end reads. You can use this example to test read assignment across the two groups. See the [ICTV algal virus family report](https://ictv.global/report_9th/dsDNA/Phycodnaviridae).
+
+### Run a default dataset
+
+Activate the `virosim` Conda environment and replace the example email with your own. The example uses 100,000 reads for `mixed-100`. Use `dataset=mixed-10` with `--n_reads 10000`, or `dataset=dna-rna-20` with `--n_reads 20000`.
+
+```bash
+dataset=mixed-100
+python virosim.py \
+  --accessions "examples/${dataset}/accessions.txt" \
+  --abundance-table "examples/${dataset}/abundance.csv" \
+  --email you@example.org \
+  --outdir "runs/${dataset}" \
+  -- --model novaseq --n_reads 100000 --cpus 1 --seed 42 --compress
+```
+
+Open `runs/<dataset>/read_proportions.csv` and compare `read_fraction` with `target_read_fraction`. These profiles specify proportions of sequencing reads. References of different lengths can have different coverage even at the same read fraction.
+
 ## Use your own inputs
 
-1. Make a text file with one NCBI Nucleotide accession per line, such as `NC_001422.1`. Include the version for reproducible reference selection. For segmented viruses, list each segment separately. The report has one row per accession.
+1. Make a text file with one NCBI Nucleotide accession per line, such as `NC_001422.1`. Include the version for reproducible reference selection. You can append a name after `#`, for example `NC_001422.1 # Escherichia phage phiX174`. For segmented viruses, list each segment separately. The report has one row per accession.
 2. Choose a table from the options below, or let InSilicoSeq choose the read distribution. A table must have one row per input accession. Use zero for an accession that should contribute no reads. To export from pandas, use `df.to_csv("abundance.csv", index=False)`. CSV and tab-delimited `.tsv` files are supported.
 3. Put ViroSim options before `--` and InSilicoSeq options after it.
 

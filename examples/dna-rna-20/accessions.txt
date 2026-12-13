@@ -1,0 +1,23 @@
+# DNA viruses
+NC_001422.1  # Escherichia phage phiX174
+NC_001332.1  # Enterobacteria phage I2-2
+NC_001416.1  # Enterobacteria phage lambda
+NC_001604.1  # Enterobacteria phage T7
+PP539709.1  # Faxonius propinquus nudivirus isolate FP6H
+NC_010191.2  # Ostreococcus tauri virus OtV5
+NC_014767.1  # Micromonas sp. RCC1109 virus MpV1
+NC_014765.1  # Bathycoccus sp. RCC1105 virus BpV1
+NC_007346.1  # Emiliania huxleyi virus 86
+NC_000852.5  # Paramecium bursaria Chlorella virus 1
+
+# RNA viruses
+NC_001367.1  # Tobacco mosaic virus
+NC_011620.1  # Potato virus X
+NC_002509.2  # Turnip mosaic virus
+NC_003630.1  # Pepper mild mottle virus
+NC_003795.1  # Shallot virus X
+NC_004322.1  # Tulip virus X
+NC_010832.1  # Lettuce virus X
+NC_003093.1  # Indian citrus ringspot virus
+NC_001801.1  # Cucumber green mottle mosaic virus
+NC_036389.1  # Chequa iflavirus isolate A14-49.4

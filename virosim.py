@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download nucleotide references, simulate paired reads, and count their origins."""
+"""Run InSilicoSeq from NCBI Nucleotide accessions and report per-reference read proportions."""
 import argparse
 import csv
 import gzip
@@ -20,7 +20,7 @@ from urllib.request import urlopen
 
 
 EFETCH = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
-ACCESSION = re.compile(r"[A-Za-z]+_?[0-9]+(?:\.[0-9]+)?")
+ACCESSION = re.compile(r"[A-Za-z]+(?:_[A-Za-z]*)?[0-9]+(?:\.[0-9]+)?")
 READ_ID = re.compile(r"(.+)_[0-9]+_[0-9]+/([12])")
 PROFILE_FLAGS = {
     "abundance": "--abundance_file",
