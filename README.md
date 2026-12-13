@@ -116,3 +116,8 @@ python -m unittest discover -s tests -v
 The test uses two synthetic sequences included in [tests/fixtures](tests/fixtures). It checks that InSilicoSeq writes both compressed FASTQ files and that the report contains exactly 10 and 30 reads at fractions 0.25 and 0.75. It runs in a temporary directory and requires no NCBI connection. Set `ISS_EXECUTABLE` if `iss` is outside your PATH.
 
 See the [InSilicoSeq usage guide](https://insilicoseq.readthedocs.io/en/latest/iss/generate.html) and the [NCBI EFetch documentation](https://www.ncbi.nlm.nih.gov/books/NBK25499/).
+
+## Contributions
+
+- **Sebastián Sáenz** defined ViroSim's requirements and directed the project.
+- **OpenAI Codex (AI assistance)** helped implement the InSilicoSeq wrapper, prepare the example datasets, write the documentation, and run tests.
