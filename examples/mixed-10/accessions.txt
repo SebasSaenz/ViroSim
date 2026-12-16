@@ -10,6 +10,6 @@ NC_011620.1  # Potato virus X
 NC_002509.2  # Turnip mosaic virus
 
 # Crayfish and crayfish-associated viruses
-NC_036389.1  # Chequa iflavirus isolate A14-49.4
+PQ206386.1  # Chequa iflavirus isolate Chequav2
 OK317707.1  # Signal crayfish-associated hepe-like virus 1
 OK317708.1  # Signal crayfish-associated toti-like virus 1

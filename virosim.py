@@ -249,7 +249,9 @@ def main():
         fasta = outdir / "references.fasta"
         prefix = outdir / "reads"
         references = write_references(accessions, args.local_fasta, args.email, fasta)
-        command = [executable, "generate", "--genomes", str(fasta), "--output", str(prefix)]
+        command = [
+            executable, "generate", "--genomes", str(fasta), "--output", str(prefix), "--compress",
+        ]
         if kind:
             table = outdir / "iss_profile.tsv"
             with table.open("w", encoding="utf-8") as handle:

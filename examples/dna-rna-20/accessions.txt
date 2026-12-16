@@ -3,7 +3,7 @@ NC_001422.1  # Escherichia phage phiX174
 NC_001332.1  # Enterobacteria phage I2-2
 NC_001416.1  # Enterobacteria phage lambda
 NC_001604.1  # Enterobacteria phage T7
-PP539709.1  # Faxonius propinquus nudivirus isolate FP6H
+PP539711.1  # Faxonius rusticus nudivirus isolate INF65hFr
 NC_010191.2  # Ostreococcus tauri virus OtV5
 NC_014767.1  # Micromonas sp. RCC1109 virus MpV1
 NC_014765.1  # Bathycoccus sp. RCC1105 virus BpV1
@@ -20,4 +20,4 @@ NC_004322.1  # Tulip virus X
 NC_010832.1  # Lettuce virus X
 NC_003093.1  # Indian citrus ringspot virus
 NC_001801.1  # Cucumber green mottle mosaic virus
-NC_036389.1  # Chequa iflavirus isolate A14-49.4
+PQ206386.1  # Chequa iflavirus isolate Chequav2

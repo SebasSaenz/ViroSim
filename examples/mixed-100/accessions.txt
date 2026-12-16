@@ -89,21 +89,21 @@ NC_003093.1  # Indian citrus ringspot virus
 NC_001801.1  # Cucumber green mottle mosaic virus
 NC_001555.1  # Tobacco etch virus
 
-# Crayfish viruses
-NC_036389.1  # Chequa iflavirus isolate A14-49.4
+# Crayfish and crayfish-associated viruses
+OK317706.1  # Signal crayfish-associated reo-like virus 1
+OK317708.1  # Signal crayfish-associated toti-like virus 1
+OK317707.1  # Signal crayfish-associated hepe-like virus 1
+PQ206388.1  # Athtab bunya-like virus isolate Chequav4, polymerase segment
+PQ206389.1  # Athtab bunya-like virus isolate Chequav4, glycoprotein segment
+PQ206392.1  # Spinareoviridae sp. isolate Chequav6 (Cherax quadricarinatus reovirus-associated record)
+PQ206386.1  # Chequa iflavirus isolate Chequav2
+KT995472.1  # Whispovirus xiabaidian strain CN01
+OP604534.1  # Decapod iridescent virus 1 isolate DIV1-mr (NCBI unverified)
 PP539711.1  # Faxonius rusticus nudivirus isolate INF65hFr
 PP539710.1  # Faxonius virilis nudivirus isolate INF2hFV
-PP539709.1  # Faxonius propinquus nudivirus isolate FP6H
+MF197913.1  # Cherax quadricarinatus iridovirus strain CQIV-CN01
 
 # Other environmental viruses (aquatic and algal)
 NC_037057.1  # Dishui lake phycodnavirus 1
 NC_010191.2  # Ostreococcus tauri virus OtV5
-NC_028112.1  # Yellowstone lake phycodnavirus 1 DNA
-NC_028110.1  # Yellowstone lake phycodnavirus 2 DNA
-NC_028108.1  # Yellowstone lake phycodnavirus 3 DNA
-NC_028093.1  # Ostreococcus lucimarinus virus 7 isolate OlV7
-NC_014767.1  # Micromonas sp. RCC1109 virus MpV1
-NC_014765.1  # Bathycoccus sp. RCC1105 virus BpV1
-NC_008724.1  # Acanthocystis turfacea Chlorella virus 1
 NC_007346.1  # Emiliania huxleyi virus 86
-NC_000852.5  # Paramecium bursaria Chlorella virus 1
